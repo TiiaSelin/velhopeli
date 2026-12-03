@@ -73,8 +73,6 @@ offset_bottom = -47.0
 scale = Vector2(0.44000125, 1)
 theme_override_styles/background = SubResource("StyleBoxFlat_q3m7n")
 theme_override_styles/fill = SubResource("StyleBoxFlat_6q2a6")
-max_value = 3.0
-value = 3.0
 show_percentage = false
 
 [node name="IceTimer" type="Timer" parent="." unique_id=30031650]
