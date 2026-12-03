@@ -2,12 +2,16 @@ extends CharacterBody2D
 
 @onready var player = get_node("/root/Game/Player")
 
-var health = 3
+var health = 2
 var normal_speed: float = 300.0
 var current_speed: float = 300.0
 @export_category("Loot")
 @export var spell_part_drop_chance := 1.0
 @export var spell_part_drops: Array[SpellPartDrop]
+
+# Scale health (and other effects possibly) according to the level.
+func apply_level_algorithm():
+	health = GameState.current_level + health
 
 #Vihollisen liike
 func _physics_process(_delta: float) -> void:

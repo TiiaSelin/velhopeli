@@ -1,5 +1,7 @@
 extends Node
 
+var current_level = 1
+
 var selected_character = 0
 var preferred_elements = []
 
