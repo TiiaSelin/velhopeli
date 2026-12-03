@@ -12,6 +12,8 @@ var current_speed: float = 300.0
 # Scale health (and other effects possibly) according to the level.
 func apply_level_algorithm():
 	health = GameState.current_level + health
+	%HealthBar.max_value = health
+	%HealthBar.value = health
 
 #Vihollisen liike
 func _physics_process(_delta: float) -> void:
